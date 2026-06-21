@@ -61,24 +61,24 @@ def parse_all_pdfs():
         folder_path = RAW_DIR / source_folder
 
         if not folder_path.exists():
-            print(f"⚠️  Folder not found: {folder_path} — skipping")
+            print(f"  Folder not found: {folder_path} — skipping")
             continue
 
         pdf_files = list(folder_path.glob("*.pdf"))
 
         if not pdf_files:
-            print(f"⚠️  No PDFs found in {folder_path} — skipping")
+            print(f"No PDFs found in {folder_path} — skipping")
             continue
 
         for pdf_path in pdf_files:
-            print(f"📄 Parsing: {pdf_path.name}")
+            print(f" Parsing: {pdf_path.name}")
 
             try:
                 raw_text = extract_text_from_pdf(pdf_path)
                 clean = clean_text(raw_text)
 
                 if len(clean) < 100:
-                    print(f"   ⚠️  Very little text extracted — may be scanned: {pdf_path.name}")
+                    print(f"     Very little text extracted — may be scanned: {pdf_path.name}")
                     continue
 
                 # Save processed text
@@ -97,10 +97,10 @@ def parse_all_pdfs():
                 }
                 results.append(result)
 
-                print(f"   ✅ Done — {result['word_count']:,} words extracted")
+                print(f"    Done — {result['word_count']:,} words extracted")
 
             except Exception as e:
-                print(f"   ❌ Error parsing {pdf_path.name}: {e}")
+                print(f"    Error parsing {pdf_path.name}: {e}")
 
     # Save metadata summary
     summary_path = PROCESSED_DIR / "parse_summary.json"
@@ -108,9 +108,9 @@ def parse_all_pdfs():
         json.dump(results, f, indent=2)
 
     print(f"\n{'='*50}")
-    print(f"✅ Parsing complete — {len(results)} files processed")
-    print(f"📁 Processed text saved to: {PROCESSED_DIR}")
-    print(f"📋 Summary saved to: {summary_path}")
+    print(f" Parsing complete — {len(results)} files processed")
+    print(f" Processed text saved to: {PROCESSED_DIR}")
+    print(f" Summary saved to: {summary_path}")
     return results
 
 

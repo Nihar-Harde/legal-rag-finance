@@ -1,0 +1,114 @@
+[
+  {
+    "filename": "sebi_cra_2025.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_cra_2025.txt",
+    "char_count": 162574,
+    "word_count": 24741
+  },
+  {
+    "filename": "sebi_icdr_regulations_2018.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_icdr_regulations_2018.txt",
+    "char_count": 1108272,
+    "word_count": 174862
+  },
+  {
+    "filename": "sebi_insider_trading_2015.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_insider_trading_2015.txt",
+    "char_count": 159887,
+    "word_count": 24581
+  },
+  {
+    "filename": "sebi_investment_advisers_2026.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_investment_advisers_2026.txt",
+    "char_count": 158255,
+    "word_count": 23186
+  },
+  {
+    "filename": "sebi_issue_capital_2026.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_issue_capital_2026.txt",
+    "char_count": 213976,
+    "word_count": 33345
+  },
+  {
+    "filename": "sebi_lodr_2026.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_lodr_2026.txt",
+    "char_count": 568492,
+    "word_count": 86808
+  },
+  {
+    "filename": "sebi_lodr_regulations_2015.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_lodr_regulations_2015.txt",
+    "char_count": 638120,
+    "word_count": 96038
+  },
+  {
+    "filename": "sebi_research_analysts_2026.pdf",
+    "source": "SEBI",
+    "source_folder": "sebi",
+    "processed_file": "sebi_research_analysts_2026.txt",
+    "char_count": 180144,
+    "word_count": 26544
+  },
+  {
+    "filename": "rbi_credit_facilities_2025.pdf",
+    "source": "RBI",
+    "source_folder": "rbi",
+    "processed_file": "rbi_credit_facilities_2025.txt",
+    "char_count": 270720,
+    "word_count": 42564
+  },
+  {
+    "filename": "rbi_kyc_directions_2025.pdf",
+    "source": "RBI",
+    "source_folder": "rbi",
+    "processed_file": "rbi_kyc_directions_2025.txt",
+    "char_count": 199903,
+    "word_count": 30928
+  },
+  {
+    "filename": "rbi_wilful_defaulters_2025.pdf",
+    "source": "RBI",
+    "source_folder": "rbi",
+    "processed_file": "rbi_wilful_defaulters_2025.txt",
+    "char_count": 49821,
+    "word_count": 7964
+  },
+  {
+    "filename": "banking_regulation_act_1949.pdf",
+    "source": "Banking Regulation Act",
+    "source_folder": "banking",
+    "processed_file": "banking_regulation_act_1949.txt",
+    "char_count": 353064,
+    "word_count": 60118
+  },
+  {
+    "filename": "pmla_2002.pdf",
+    "source": "PMLA",
+    "source_folder": "pmla",
+    "processed_file": "pmla_2002.txt",
+    "char_count": 63813,
+    "word_count": 10008
+  },
+  {
+    "filename": "pmla_rules_2005.pdf",
+    "source": "PMLA",
+    "source_folder": "pmla",
+    "processed_file": "pmla_rules_2005.txt",
+    "char_count": 137917,
+    "word_count": 22772
+  }
+]

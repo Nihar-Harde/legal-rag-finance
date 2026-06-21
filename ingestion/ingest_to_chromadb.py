@@ -38,21 +38,21 @@ def setup_chromadb() -> chromadb.Collection:
     # Delete existing collection if it exists (clean re-run)
     existing = [c.name for c in client.list_collections()]
     if COLLECTION_NAME in existing:
-        print(f"⚠️  Existing collection found — deleting for clean ingest")
+        print(f"  Existing collection found — deleting for clean ingest")
         client.delete_collection(COLLECTION_NAME)
 
     collection = client.create_collection(
         name=COLLECTION_NAME,
         metadata={"hnsw:space": "cosine"},  # cosine similarity
     )
-    print(f"✅ ChromaDB collection created: {COLLECTION_NAME}")
+    print(f" ChromaDB collection created: {COLLECTION_NAME}")
     return collection
 
 
 def ingest_chunks(chunks: list[dict], collection: chromadb.Collection, model: SentenceTransformer):
     """Embed chunks in batches and add to ChromaDB."""
     total = len(chunks)
-    print(f"\n📥 Ingesting {total} chunks in batches of {BATCH_SIZE}...")
+    print(f"\n Ingesting {total} chunks in batches of {BATCH_SIZE}...")
 
     for batch_start in range(0, total, BATCH_SIZE):
         batch = chunks[batch_start: batch_start + BATCH_SIZE]
@@ -84,15 +84,15 @@ def ingest_chunks(chunks: list[dict], collection: chromadb.Collection, model: Se
             metadatas=metadatas,
         )
 
-        print(f"   ✅ Batch {batch_start + 1}–{batch_end} / {total} ingested")
+        print(f"    Batch {batch_start + 1}–{batch_end} / {total} ingested")
 
     print(f"\n{'='*50}")
-    print(f"✅ Ingestion complete — {total} chunks stored in ChromaDB")
+    print(f" Ingestion complete — {total} chunks stored in ChromaDB")
 
 
 def verify_collection(collection: chromadb.Collection):
     """Quick verification — test a sample query."""
-    print("\n🔍 Running verification query...")
+    print("\n Running verification query...")
 
     # Test query
     test_query = "insider trading regulations penalty"
@@ -113,22 +113,22 @@ def verify_collection(collection: chromadb.Collection):
 
 
 def main():
-    print("🚀 Phase 2 — Step 3: Embedding + ChromaDB Ingestion")
+    print(" Phase 2 — Step 3: Embedding + ChromaDB Ingestion")
     print("="*50)
 
     # Load chunks
-    print("📂 Loading chunks...")
+    print(" Loading chunks...")
     chunks = load_chunks()
     print(f"   Loaded {len(chunks)} chunks")
 
     # Load embedding model
-    print(f"\n🤖 Loading embedding model: {EMBEDDING_MODEL}")
+    print(f"\n Loading embedding model: {EMBEDDING_MODEL}")
     print("   (First run will download ~120MB — subsequent runs are instant)")
     model = SentenceTransformer(EMBEDDING_MODEL)
-    print("   ✅ Model loaded")
+    print("    Model loaded")
 
     # Setup ChromaDB
-    print(f"\n🗄️  Setting up ChromaDB at ./{CHROMA_DIR}/")
+    print(f"\n  Setting up ChromaDB at ./{CHROMA_DIR}/")
     collection = setup_chromadb()
 
     # Ingest
@@ -137,9 +137,9 @@ def main():
     # Verify
     verify_collection(collection)
 
-    print(f"\n🎉 Phase 2 complete! Your vector store is ready.")
-    print(f"📁 ChromaDB stored at: ./{CHROMA_DIR}/")
-    print(f"➡️  Next: Phase 3 — FastAPI backend + RAG query pipeline")
+    print(f"\n Phase 2 complete! Your vector store is ready.")
+    print(f" ChromaDB stored at: ./{CHROMA_DIR}/")
+    print(f"  Next: Phase 3 — FastAPI backend + RAG query pipeline")
 
 
 if __name__ == "__main__":

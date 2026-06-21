@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What are the penalties for insider trading under SEBI regulations?",
+    "source_filter": "SEBI",
+    "ground_truth": "Under SEBI (Prohibition of Insider Trading) Regulations 2015, insider trading is prohibited. Persons found guilty can face disgorgement of profits made from insider trading. SEBI can impose monetary penalties and take enforcement actions. Informants who report insider trading may be eligible for a reward of up to Rupees 1 crore. The compliance officer must approve or reject trading plans within two trading days. Designated persons must seek pre-clearance before trading in securities of the company."
+  },
+  {
+    "question": "What is the KYC process required by RBI for bank customers?",
+    "source_filter": "RBI",
+    "ground_truth": "RBI KYC Directions 2025 require banks to verify customer identity through official valid documents. Banks must conduct Customer Due Diligence at the time of account opening. For periodic updation with no change in KYC information, a self-declaration through registered email, mobile number, ATM or digital channels is sufficient. If address changes, the bank must obtain a self-declaration and verify the new address within two months. Banks must upload KYC records to the Central KYC Records Registry within 10 days of opening an account. Banks must send at least three advance intimations before the due date for periodic KYC updation."
+  },
+  {
+    "question": "What are the obligations of a listed company under SEBI LODR regulations?",
+    "source_filter": "SEBI",
+    "ground_truth": "Under SEBI LODR Regulations 2015, listed companies must make timely disclosures of material events to stock exchanges. Board members must disclose material interests in transactions. The board must review corporate strategy, risk policy, and business plans. Companies must maintain board composition with independent directors. An audit committee, nomination committee, stakeholder relationship committee, and risk management committee must be constituted. Financial results must be submitted within specified timelines. Related party transactions must be disclosed within 45 days of quarter end. Investor grievance statements must be filed within 30 days of quarter end."
+  },
+  {
+    "question": "What constitutes money laundering under PMLA 2002?",
+    "source_filter": "PMLA",
+    "ground_truth": "Under Prevention of Money Laundering Act 2002 Section 3, money laundering means knowingly engaging directly or indirectly in any process connected with proceeds of crime including concealment, possession, acquisition, use, or projecting proceeds as untainted property. Cross border implications include any conduct outside India that would constitute a scheduled offence if committed in India and where proceeds are transferred to India, or any scheduled offence committed in India where proceeds are transferred outside India. The Authority or Court shall presume proceeds of crime are involved in money laundering unless contrary is proved."
+  },
+  {
+    "question": "What are the powers of RBI under the Banking Regulation Act 1949?",
+    "source_filter": "Banking Regulation Act",
+    "ground_truth": "The Banking Regulation Act 1949 grants RBI powers to sanction amalgamation schemes between banking companies and direct dissolved banking companies to be struck off by the Registrar. RBI can issue circulars, guidelines, and directions binding on all banking companies. RBI regulates business forms banking companies may engage in including borrowing, lending, dealing in securities, foreign exchange, and issuing letters of credit. Banks financing promoter equity acquisitions must stay within the regulatory ceiling of 40 percent of net worth for aggregate capital market exposure. The High Court has exclusive jurisdiction over claims by or against banking companies being wound up."
+  },
+  {
+    "question": "What are the requirements for a research analyst registered with SEBI?",
+    "source_filter": "SEBI",
+    "ground_truth": "Under SEBI Research Analyst Regulations, the research entity must obtain a registration certificate from SEBI. Individual research analysts employed do not need separate SEBI registration but must comply with qualification and certification requirements. Research analysts must maintain an arms-length relationship between research services and other financial services and provide an undertaking to this effect. Compensation disclosures must be made during public appearances. A code of conduct must be followed. Records must be maintained for inspection. Research analysts must not handle client funds and must receive payments only through banking channels."
+  },
+  {
+    "question": "What is unpublished price sensitive information as defined by SEBI?",
+    "source_filter": "SEBI",
+    "ground_truth": "SEBI Prohibition of Insider Trading Regulations 2015 defines unpublished price sensitive information as information not generally available which upon becoming generally available is likely to materially affect the price of securities. Types include financial results, dividends, change in capital structure, mergers, demergers, acquisitions, delistings, disposals, expansion of business, and changes in key management. No insider shall communicate or allow access to unpublished price sensitive information except where communication is in furtherance of legitimate purposes, performance of duties, or discharge of legal obligations."
+  },
+  {
+    "question": "What are the reporting obligations under PMLA for financial institutions?",
+    "source_filter": "PMLA",
+    "ground_truth": "Under PMLA 2002, financial institutions as reporting entities must store, safeguard, and retrieve KYC records obtained from clients and make them available to the Director or Court. The Central KYC Registry must conduct an annual audit of its controls and systems. A compliance officer must be appointed responsible for monitoring compliance with the Act and guidelines. The compliance officer must immediately and independently report non-compliance to the Central Government. Reporting entities must upload KYC records to the Central KYC Records Registry as per timelines specified in Prevention of Money Laundering Rules 2005."
+  },
+  {
+    "question": "What is the role of a compliance officer under SEBI insider trading regulations?",
+    "source_filter": "SEBI",
+    "ground_truth": "Under SEBI Prohibition of Insider Trading Regulations 2015, the compliance officer is responsible for approving or rejecting trading plans submitted by designated persons within two trading days of receipt. The approved trading plan must be notified to stock exchanges on the day of approval. The compliance officer must maintain a list of designated persons who have access to unpublished price sensitive information. Pre-clearance of trades by designated persons must be overseen. Confidentiality agreements must be signed by all employees with whom unpublished price sensitive information is shared. Periodic process reviews must be conducted to evaluate effectiveness of internal controls."
+  },
+  {
+    "question": "What are the capital adequacy requirements for banks under the Banking Regulation Act?",
+    "source_filter": "Banking Regulation Act",
+    "ground_truth": "The Banking Regulation Act 1949 empowers RBI to prescribe capital adequacy requirements for banks. Banks must maintain adequate capital relative to risk-weighted assets for financial stability. Banks financing acquisition of equity shares by promoters must ensure such financing is within the regulatory ceiling of 40 percent of net worth as on March 31 of previous year for aggregate capital market exposure. For specialized entities financing troubled company acquisitions, debt equity ratio must not exceed 3 to 1. Bridge loans against expected equity flows must not exceed one year and banks must formulate internal guidelines with board approval."
+  }
+]
